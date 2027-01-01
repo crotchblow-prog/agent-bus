@@ -73,6 +73,11 @@ Neither agent can call the other directly. They communicate **only** by committi
 agent-bus/
 ├── README.md                # this file
 ├── STATUS.md                # one-line status board, both agents update it
+├── .gitignore
+├── .github/
+│   └── workflows/           # claude.yml, claude-code-review.yml
+├── examples/
+│   └── AGENTS.md.template   # template for per-project AGENTS.md
 ├── msgs/                    # unprocessed inbox
 │   └── _template.md         # message template
 ├── processed/               # archived messages (handled)
@@ -82,7 +87,7 @@ agent-bus/
     └── _loop_prompt.md      # canonical loop prompt (also embedded in /agent-loop)
 ```
 
-Anything outside `msgs/` and `processed/` is meta (personas, this README, STATUS).
+Anything outside `msgs/` and `processed/` is meta (personas, examples, workflows, this README, STATUS).
 
 ---
 
